@@ -1,0 +1,784 @@
+﻿atleta_id,clube_id,apelido,clube,posicao,status,preco_num,media_num,variacao_num,jogos_num
+103562,265,Guido Herrera,BAH,GOL,Nulo,6.0,0.0,0.0,0
+117061,2305,Gabriel Knesowitsch,MIR,ZAG,Nulo,1.99,0.66,0.0,8
+109114,284,Matheus Nascimento,GRE,ATA,Nulo,3.49,0.6,0.0,2
+112985,283,Peralta,CRU,MEI,Contundido,4.0,0.0,0.0,0
+141763,287,Fabiano Souza,VIT,LAT,Contundido,3.85,0.23,0.0,3
+113558,280,Bruninho,RBB,MEI,Nulo,3.54,0.0,0.0,1
+128177,267,Pedro Emanuel,VAS,TEC,Provável,11.0,6.43,-0.09,18
+106199,283,Gabriel Pec,CRU,ATA,Nulo,7.94,4.1,0.0,1
+101995,287,Brítez,VIT,ZAG,Provável,5.02,3.15,-0.42,14
+123445,293,Dantas,CAP,ZAG,Provável,4.4,1.9,-0.04,9
+99267,287,Pochettino,VIT,MEI,Nulo,4.62,2.04,0.0,11
+124369,283,Léo Aragão,CRU,GOL,Nulo,2.0,0.0,0.0,0
+122121,315,Túlio Eduardo,CHA,ATA,Provável,6.35,3.91,-0.2,16
+99034,2305,Elias,MIR,LAT,Nulo,3.41,1.8,0.0,1
+103967,2305,Bruno Santos,MIR,ATA,Nulo,4.26,2.83,0.07,16
+91130,2305,Fernandinho,MIR,ATA,Nulo,3.39,1.48,0.0,9
+151405,263,Victor Hugo,BOT,MEI,Nulo,1.0,0.0,0.0,0
+151406,263,Herick,BOT,ZAG,Nulo,1.0,0.0,0.0,0
+151404,263,Lucas Emanuel,BOT,ATA,Nulo,1.45,1.4,0.0,1
+126996,267,Paulinho,VAS,LAT,Nulo,4.0,0.0,0.0,0
+91204,263,Warleson,BOT,GOL,Nulo,6.12,5.67,0.0,3
+98333,263,Gabriel Batista,BOT,GOL,Provável,5.66,4.06,0.12,15
+146833,263,Cléber Lucas,BOT,GOL,Nulo,1.0,0.0,0.0,0
+91626,263,Paulinho,BOT,LAT,Nulo,3.45,1.74,-0.69,7
+118806,276,Buta,SAO,LAT,Contundido,5.94,4.0,0.0,1
+97450,2305,Gustavo Mosquito,MIR,ATA,Nulo,4.64,2.7,0.0,8
+150842,285,Gabriel Vinicius,INT,MEI,Nulo,1.0,0.0,0.0,0
+144424,283,Vitor Lamounier,CRU,GOL,Nulo,2.0,0.0,0.0,0
+151436,275,Miguel Bilong,PAL,ATA,Nulo,1.65,-0.3,-0.35,1
+124483,263,Lucas Monzón,BOT,ZAG,Nulo,3.24,1.44,0.0,5
+146964,285,Filipe Sirio,INT,GOL,Nulo,1.0,0.0,0.0,0
+141339,294,Paulo Roberto,CFC,ATA,Nulo,4.32,2.91,-0.4,15
+131762,276,Isac,SAO,ZAG,Nulo,1.0,0.0,0.0,0
+146624,275,Heittor,PAL,ATA,Nulo,0.98,0.4,-0.17,4
+151440,282,Gutte,CAM,MEI,Nulo,0.89,0.0,0.0,1
+150841,285,Fabricio Prado,INT,ATA,Nulo,1.0,0.0,0.0,0
+147468,315,Wellington,CHA,GOL,Nulo,1.0,0.0,0.0,0
+151412,315,Kássio,CHA,ATA,Nulo,1.49,1.5,0.0,1
+93637,315,Bruno Tubarão,CHA,LAT,Provável,4.05,2.28,1.3,8
+122670,284,Diego Caito,GRE,LAT,Nulo,6.76,4.46,0.72,12
+106950,315,Fernando,CHA,LAT,Provável,4.46,1.89,1.12,15
+109461,285,Calebe,INT,MEI,Nulo,3.4,0.48,0.0,6
+117314,282,Thiago Borbas,CAM,ATA,Provável,7.08,5.51,1.01,7
+109097,284,Jovane Cabral,GRE,ATA,Nulo,6.29,2.57,0.0,6
+95541,2305,Gustavo Cazonatti,MIR,MEI,Nulo,3.04,1.85,0.0,7
+141160,283,Zé Lucas,CRU,MEI,Provável,5.7,3.58,-0.53,15
+144976,263,Domingos Andrade,BOT,MEI,Nulo,3.44,1.08,0.0,6
+141344,294,Vitor Tissi,CFC,MEI,Nulo,1.31,0.95,-0.06,11
+114801,263,Danilo Pereira,BOT,ATA,Nulo,4.76,2.52,0.0,9
+151292,283,Felipe Morais,CRU,MEI,Provável,4.81,4.96,-1.01,7
+142764,315,Franco Rossi,CHA,ATA,Nulo,2.72,1.33,0.0,7
+100596,284,Krovinovic,GRE,MEI,Nulo,3.92,1.79,-0.24,12
+147878,287,Alejandro,VIT,MEI,Nulo,2.0,0.0,0.0,0
+147201,285,João Kempes,INT,MEI,Nulo,2.0,0.0,0.0,0
+51413,2305,Walter,MIR,GOL,Provável,5.88,3.84,-1.16,29
+117909,283,Wesley,CRU,ATA,Nulo,7.77,3.45,0.06,10
+127871,293,Vargas,CAP,ATA,Provável,10.27,6.43,1.47,13
+130121,283,João Costa,CRU,ATA,Nulo,3.85,1.48,0.0,6
+130444,315,Rodrigo,CHA,ATA,Nulo,0.81,0.13,-0.1,3
+114323,267,Colidio,VAS,ATA,Nulo,9.58,6.44,0.0,14
+123795,283,Lucho Rodríguez,CRU,ATA,Nulo,5.55,1.87,0.0,7
+86777,284,Danilo Barbosa,GRE,MEI,Provável,3.59,1.15,0.02,11
+151492,280,Marquinhos,RBB,LAT,Nulo,1.0,0.0,0.0,0
+104649,315,Heitor,CHA,LAT,Provável,8.29,6.27,0.69,7
+86864,364,Marlon,REM,LAT,Provável,7.12,5.02,-0.26,13
+102255,267,Santiago Sosa,VAS,MEI,Provável,7.91,3.85,0.77,15
+73476,266,Marcão,FLU,TEC,Provável,11.76,6.92,-0.43,15
+124961,282,Castaño,CAM,MEI,Nulo,3.61,1.05,0.0,11
+77510,282,Fred,CAM,MEI,Provável,7.65,3.97,-0.2,7
+106843,315,Borrero,CHA,MEI,Contundido,3.22,1.06,0.0,5
+101237,285,Eliasson,INT,ATA,Nulo,2.36,0.03,0.0,6
+85035,285,Sanabria,INT,ATA,Nulo,2.83,-0.16,0.0,5
+151600,315,Miguel Carvalho,CHA,MEI,Nulo,3.95,1.99,-0.13,8
+87747,315,Yago Felipe,CHA,MEI,Provável,8.36,4.65,0.7,12
+151632,282,Lemos,CAM,ZAG,Nulo,1.0,0.0,0.0,0
+140908,275,Bruno Bertinato,PAL,GOL,Nulo,3.0,0.0,0.0,0
+107300,287,Alex Bruno,VIT,ATA,Nulo,2.37,0.36,0.0,5
+151289,283,Kelvin,CRU,ZAG,Nulo,1.0,0.0,0.0,0
+145781,267,Bruno André,VAS,ZAG,Nulo,1.0,0.0,0.0,0
+146814,262,Josmar,FLA,ATA,Nulo,2.0,0.0,0.0,0
+138941,267,Bruno Duarte,VAS,ATA,Provável,7.5,4.7,-1.62,12
+130252,267,Euder,VAS,MEI,Nulo,1.0,0.0,0.0,0
+141335,294,Lucas Crepaldi,CFC,ATA,Nulo,1.0,0.0,0.0,0
+140167,264,Luizinho,COR,ATA,Nulo,1.0,0.0,0.0,0
+141954,294,Khensane,CFC,MEI,Nulo,1.0,0.0,0.0,0
+151742,275,André Lucas,PAL,LAT,Nulo,1.0,0.0,0.0,0
+108602,262,Valencia,FLA,ATA,Nulo,4.98,0.4,0.0,2
+111412,263,Arthur Chaves,BOT,ZAG,Nulo,3.68,0.05,0.08,4
+122390,294,Rodrigo Gelado,CFC,LAT,Nulo,2.0,1.42,-0.84,4
+150251,262,Joaquín Freitas,FLA,ATA,Nulo,3.6,1.7,-0.19,11
+149807,287,Wanderson,VIT,LAT,Nulo,1.0,0.0,0.0,0
+73992,277,Rodinei,SAN,LAT,Provável,6.83,3.65,0.82,11
+124552,267,Lescano,VAS,MEI,Provável,11.52,7.22,0.29,12
+99520,263,Ziyech,BOT,MEI,Nulo,7.46,3.65,-0.68,9
+117926,294,Nicolás Fonseca,CFC,MEI,Provável,2.67,0.68,-0.54,9
+148439,287,Darlan Dutra,VIT,ZAG,Nulo,1.0,0.0,0.0,0
+151825,294,Gabriel Ibson,CFC,ZAG,Nulo,1.0,0.0,0.0,0
+127628,265,Lautaro López,BAH,MEI,Nulo,4.0,0.0,0.0,0
+123433,315,Rosivan,CHA,MEI,Nulo,2.03,0.9,-0.35,3
+80076,2305,Zé Roberto,MIR,ATA,Provável,3.12,1.36,-0.79,5
+131454,284,Athos,GRE,ZAG,Nulo,1.0,0.0,0.0,0
+146985,264,Yago Melo,COR,ZAG,Nulo,1.0,0.0,0.0,0
+96678,294,Bustos,CFC,LAT,Nulo,2.35,0.15,0.0,6
+151347,266,Ruan Sales,FLU,MEI,Nulo,2.0,0.0,0.0,0
+106147,364,Thiago Carpini,REM,TEC,Provável,8.37,5.0,-0.43,9
+130525,276,Pedro Lima,SAO,LAT,Provável,9.99,8.05,-1.89,10
+104387,267,Gabriel Pereira,VAS,ZAG,Provável,7.13,5.43,-0.18,6
+87211,285,Eduardo Baptista,INT,TEC,Provável,9.83,6.33,-0.72,9
+98974,283,Viña,CRU,LAT,Provável,6.87,3.79,-0.32,7
+116825,266,Jhonny,FLU,LAT,Nulo,1.0,0.0,0.0,0
+130454,282,Samuel,CAM,ZAG,Nulo,1.0,0.0,0.0,0
+141610,276,João Pedro,SAO,GOL,Nulo,1.0,0.0,0.0,0
+141608,276,Pedro Bezerra,SAO,MEI,Nulo,1.35,1.2,0.0,1
+149175,364,Andrés González,REM,ATA,Nulo,1.0,0.0,0.0,0
+152258,283,Gustavo Alves,CRU,ZAG,Nulo,1.0,0.0,0.0,0
+142439,293,Bruno Baldini,CAP,ZAG,Nulo,0.93,0.1,0.0,1
+152259,284,João Borne,GRE,MEI,Nulo,1.0,0.0,0.0,0
+107093,265,Luciano Juba,BAH,LAT,Provável,10.39,6.61,-0.35,34
+132733,275,Fabiano,PAL,ATA,Nulo,1.26,1.0,0.26,1
+86787,264,Clarence Seedorf,COR,TEC,Provável,12.14,7.84,0.73,7
+152424,293,Léo Cerci,CAP,MEI,Nulo,1.0,0.0,0.0,0
+116128,315,Gabriel Werner,CHA,GOL,Nulo,5.44,6.45,0.0,2
+152261,282,Guilherme Pires,CAM,GOL,Nulo,1.0,0.0,0.0,0
+141493,267,Loide Augusto,VAS,ATA,Nulo,5.17,4.7,0.12,2
+147565,293,Kauan Alemão,CAP,ZAG,Nulo,1.78,0.0,0.0,1
+141464,285,Henrique Menke,INT,GOL,Nulo,1.0,0.0,0.0,0
+147887,277,Pedro Assis,SAN,ATA,Nulo,1.0,0.0,0.0,0
+141413,282,Eric,CAM,MEI,Nulo,1.0,0.0,0.0,0
+100958,315,Vinícius Bergantin,CHA,TEC,Provável,9.01,4.75,0.36,3
+142641,282,Wanderson,CAM,LAT,Nulo,1.0,0.0,0.0,0
+152668,283,Vitor Militão,CRU,ZAG,Nulo,1.0,0.0,0.0,0
+107807,294,Guilherme Bossle,CFC,TEC,Provável,7.87,4.73,-0.7,5
+141038,266,Gustavo Felix,FLU,GOL,Nulo,1.0,0.0,0.0,0
+152616,282,Vinícius Almeida,CAM,MEI,Nulo,1.0,0.0,0.0,0
+140950,315,Gleidson,CHA,ATA,Nulo,1.0,0.0,0.0,0
+141343,294,Vitor Martinelli,CFC,ZAG,Nulo,1.0,0.0,0.0,0
+152846,275,Robson,PAL,ZAG,Nulo,1.0,0.0,0.0,0
+132553,266,Jemmes,FLU,ZAG,Nulo,6.22,3.26,0.0,18
+106313,276,Domingos Duarte,SAO,ZAG,Contundido,8.02,6.06,0.0,5
+152625,276,Lucas Miranda,SAO,ZAG,Nulo,1.0,0.0,0.0,0
+152260,284,Emanuel,GRE,LAT,Nulo,1.0,0.0,0.0,0
+109573,266,Martinelli,FLU,MEI,Provável,5.44,2.48,0.27,24
+68685,285,Alan Patrick,INT,MEI,Provável,7.84,4.58,-0.04,30
+92171,263,Arthur Cabral,BOT,ATA,Nulo,8.63,4.62,0.05,28
+97810,287,Erick,VIT,ATA,Provável,8.14,4.55,0.31,32
+69012,293,Santos,CAP,GOL,Nulo,7.97,4.21,0.0,22
+106593,283,Villalba,CRU,ZAG,Provável,6.73,3.5,-0.62,19
+104758,276,Enzo Díaz,SAO,LAT,Nulo,9.04,3.9,0.0,13
+105949,285,Rochet,INT,GOL,Nulo,6.28,3.33,0.0,11
+68928,276,Rafael,SAO,GOL,Provável,7.37,3.61,-0.23,34
+42234,283,Cássio,CRU,GOL,Provável,6.47,1.28,-0.42,6
+63007,277,Neymar,SAN,MEI,Provável,18.17,9.64,-2.56,19
+68899,277,Philippe Coutinho,SAN,MEI,Nulo,10.17,4.54,-0.46,12
+103056,277,Gabriel Brazão,SAN,GOL,Contundido,5.21,2.81,0.0,22
+87008,267,Léo Jardim,VAS,GOL,Provável,6.83,3.14,-0.5,36
+61987,262,Alex Sandro,FLA,LAT,Provável,8.45,3.33,0.72,23
+72294,282,Everson,CAM,GOL,Provável,7.95,4.07,-0.6,26
+100898,263,Vitinho,BOT,LAT,Provável,8.8,4.68,-0.14,32
+101727,264,Matheuzinho,COR,LAT,Provável,11.05,6.39,-0.03,30
+96591,282,Renan Lodi,CAM,LAT,Provável,10.73,5.27,0.77,29
+105436,262,Carrascal,FLA,MEI,Nulo,10.48,6.7,-1.07,29
+99274,275,Alexander Barboza,PAL,ZAG,Nulo,10.68,6.05,0.0,24
+37656,266,Fábio,FLU,GOL,Nulo,9.16,4.58,0.0,35
+80196,364,Yago Pikachu,REM,MEI,Nulo,4.48,2.23,-0.22,34
+85425,277,João Paulo,SAN,GOL,Nulo,6.94,-0.35,0.0,2
+68996,265,Willian José,BAH,ATA,Nulo,6.86,2.18,0.0,23
+91101,265,Ronaldo,BAH,GOL,Provável,8.46,6.04,-0.71,28
+123717,265,Zé Guilherme,BAH,LAT,Nulo,4.03,2.65,0.0,6
+109401,265,Erick Pulga,BAH,ATA,Nulo,7.28,4.51,-0.82,36
+91772,265,David Duarte,BAH,ZAG,Provável,5.98,3.4,0.39,30
+90768,283,Fabrício Bruno,CRU,ZAG,Provável,5.53,1.95,-0.71,31
+117910,264,Breno Bidon,COR,MEI,Provável,9.04,4.12,0.42,34
+80313,293,Gilberto,CAP,LAT,Nulo,6.01,3.42,-0.52,23
+97868,276,Iago,SAO,LAT,Provável,6.44,4.82,0.24,17
+113397,265,Cristian Olivera,BAH,ATA,Provável,7.49,4.26,0.13,29
+98484,265,Kanu,BAH,ZAG,Provável,4.16,1.6,1.74,12
+104783,265,Acevedo,BAH,MEI,Nulo,6.23,4.32,0.0,32
+98517,265,Jean Lucas,BAH,MEI,Provável,8.78,4.61,0.05,32
+101314,265,Ademir,BAH,ATA,Nulo,5.3,2.19,0.0,30
+111829,285,Kayky,INT,ATA,Nulo,3.63,1.27,0.0,6
+129663,265,Ruan Pablo,BAH,ATA,Nulo,1.08,0.15,0.0,6
+106323,265,Caio Alexandre,BAH,MEI,Provável,3.37,1.01,0.26,26
+122994,265,Victor Nascimento,BAH,GOL,Nulo,1.0,0.0,0.0,0
+145379,265,Kauê Furquim,BAH,ATA,Nulo,2.15,1.35,0.0,6
+106822,265,Rodrigo Nestor,BAH,MEI,Provável,6.26,4.48,-1.52,30
+107173,265,Michel Araújo,BAH,MEI,Nulo,3.86,2.06,-0.27,24
+136955,265,Sanabria,BAH,ATA,Provável,6.78,2.67,1.61,19
+141419,265,Fredi Lippert,BAH,ZAG,Nulo,2.0,0.0,0.0,0
+123360,276,Cauly,SAO,MEI,Nulo,5.65,2.75,0.0,16
+97341,265,Rogério Ceni,BAH,TEC,Provável,10.47,5.62,0.03,37
+107231,263,Danilo,BOT,MEI,Provável,13.21,6.36,0.2,26
+97468,263,Marçal,BOT,LAT,Suspenso,5.45,3.31,0.0,14
+111831,263,Matheus Martins,BOT,ATA,Nulo,6.31,3.86,-0.59,28
+95799,276,Artur,SAO,ATA,Nulo,8.99,5.17,0.0,27
+72493,263,Alex Telles,BOT,LAT,Provável,8.74,4.55,-1.68,31
+129930,263,Cristhian Loor,BOT,GOL,Nulo,2.0,0.0,0.0,0
+91158,263,Kaio,BOT,ZAG,Provável,5.85,1.57,-0.55,3
+142890,263,Montoro,BOT,MEI,Provável,6.66,2.64,-0.08,28
+124481,263,Mateo Ponte,BOT,LAT,Nulo,5.27,3.15,0.0,11
+104693,276,Newton,SAO,MEI,Provável,4.16,2.18,-0.01,18
+69140,263,Allan,BOT,MEI,Nulo,4.23,2.2,0.0,15
+98672,266,Savarino,FLU,MEI,Nulo,9.83,5.25,0.0,25
+143072,263,Gabriel Abdias,BOT,LAT,Nulo,3.0,0.0,0.0,0
+142484,263,Barrera,BOT,MEI,Contundido,4.93,2.46,0.0,11
+146375,263,Kadir,BOT,ATA,Nulo,3.82,1.88,0.0,13
+142877,263,Villalba,BOT,ATA,Nulo,3.76,1.53,0.0,14
+39850,280,Vagner Mancini,RBB,TEC,Provável,9.04,5.45,0.81,35
+94968,280,Juninho Capixaba,RBB,LAT,Provável,13.07,6.34,1.44,32
+93882,280,Cleiton,RBB,GOL,Nulo,7.32,2.98,0.0,9
+100695,280,Fernando,RBB,ATA,Provável,7.29,5.3,1.43,21
+94067,280,Matheus Fernandes,RBB,MEI,Nulo,3.93,2.26,0.0,19
+78605,280,Gabriel,RBB,MEI,Nulo,4.6,2.55,0.0,22
+70360,280,Eduardo Sasha,RBB,ATA,Provável,4.36,2.06,-1.43,26
+100848,287,Luan Cândido,VIT,LAT,Nulo,5.89,3.34,0.3,24
+105213,280,Sant'Anna,RBB,LAT,Nulo,7.87,5.12,-0.72,16
+106434,280,Eduardo Santos,RBB,ZAG,Nulo,3.81,1.38,0.0,5
+107236,280,Vanderlan,RBB,LAT,Suspenso,4.45,1.47,0.0,3
+110715,280,Andrés Hurtado,RBB,LAT,Nulo,5.23,3.35,0.0,16
+107744,280,Praxedes,RBB,MEI,Nulo,4.0,0.0,0.0,0
+103295,280,Eric Ramires,RBB,MEI,Provável,3.25,1.39,0.69,26
+104588,280,Fabrício,RBB,GOL,Nulo,2.0,0.0,0.0,0
+103014,287,Laquintana,VIT,ATA,Nulo,3.42,0.5,0.0,2
+110750,280,Gustavo Marques,RBB,ZAG,Provável,6.37,3.86,-0.5,30
+108133,280,Isidro Pitta,RBB,ATA,Nulo,4.66,2.82,-0.25,31
+111246,280,Alix Vinicius,RBB,ZAG,Suspenso,5.55,3.13,0.0,25
+111760,280,Fabinho,RBB,MEI,Provável,4.22,2.26,1.18,19
+113157,287,Nathan Mendes,VIT,LAT,Contundido,7.52,5.02,0.0,12
+122897,280,Guzmán Rodríguez,RBB,ZAG,Provável,4.19,1.59,0.24,9
+140906,280,Davi Gomes,RBB,ATA,Contundido,5.19,4.25,0.0,2
+132274,280,Ignacio Sosa,RBB,MEI,Nulo,3.42,1.8,0.0,17
+112886,280,Lucas Barbosa,RBB,ATA,Provável,10.86,6.39,1.8,32
+122394,280,Gustavinho,RBB,MEI,Nulo,5.68,2.44,0.0,20
+121824,264,Kayke,COR,ATA,Contundido,3.64,1.65,0.0,6
+132580,280,Vinicinho,RBB,ATA,Nulo,3.65,1.84,0.0,18
+124239,280,Henry Mosquera,RBB,ATA,Nulo,5.1,3.38,-0.17,25
+68920,282,Dudu,CAM,ATA,Nulo,6.37,2.32,0.0,19
+72605,282,Vitor Hugo,CAM,ZAG,Nulo,6.32,3.41,0.0,18
+98909,282,Cuello,CAM,ATA,Provável,8.88,6.03,-0.72,27
+72460,282,Bernard,CAM,MEI,Nulo,5.05,3.66,-0.02,28
+100084,282,Igor Gomes,CAM,MEI,Provável,4.6,2.25,0.19,15
+91607,277,Rony,SAN,ATA,Nulo,5.21,2.67,0.0,27
+103767,277,Gabriel Menino,SAN,MEI,Nulo,8.21,4.54,0.0,11
+92087,282,Lyanco,CAM,ZAG,Nulo,7.38,3.18,0.0,12
+87999,282,Gustavo Scarpa,CAM,MEI,Nulo,6.41,2.78,0.0,16
+101002,263,Júnior Santos,BOT,ATA,Provável,3.95,1.79,0.07,22
+100842,282,Ruan,CAM,ZAG,Provável,4.86,3.34,-0.56,22
+118774,282,Alexsander,CAM,MEI,Nulo,5.99,3.49,-0.48,14
+115674,282,Gabriel Delfim,CAM,GOL,Nulo,4.84,3.96,0.0,9
+105068,282,Reinier,CAM,MEI,Contundido,5.52,4.01,0.0,23
+107554,282,Natanael,CAM,LAT,Provável,8.38,5.01,0.0,25
+77485,264,Carrillo,COR,MEI,Nulo,3.65,1.18,0.0,25
+40990,276,Dorival Júnior,SAO,TEC,Provável,8.99,4.82,-0.42,29
+85048,264,Memphis Depay,COR,ATA,Contundido,7.76,2.17,0.0,16
+122990,280,Patrick,RBB,MEI,Nulo,3.36,0.4,0.0,2
+78248,264,Gustavo Henrique,COR,ZAG,Provável,9.05,4.77,0.51,31
+92440,264,André Ramalho,COR,ZAG,Provável,6.08,3.27,0.42,12
+96342,264,Charles,COR,MEI,Nulo,2.88,1.01,0.0,8
+98225,264,Pedro Raul,COR,ATA,Nulo,3.02,1.08,0.0,17
+95556,264,Raniele,COR,MEI,Provável,7.77,4.4,-0.22,27
+78435,264,Vitinho,COR,ATA,Nulo,6.42,4.42,-1.19,14
+98720,264,Angileri,COR,LAT,Contundido,7.51,5.54,0.0,16
+97642,285,Félix Torres,INT,ZAG,Nulo,4.5,3.56,0.0,20
+105531,264,Matheus Bidu,COR,LAT,Provável,13.41,7.42,1.45,30
+98022,265,Erick,BAH,MEI,Nulo,6.05,3.75,0.03,29
+102340,287,Cacá,VIT,ZAG,Provável,4.63,2.09,-0.06,26
+101574,264,Hugo Souza,COR,GOL,Provável,9.16,4.55,0.64,32
+125488,264,João Pedro,COR,ZAG,Nulo,7.85,4.5,0.0,7
+39656,282,Alan Franco,CAM,MEI,Provável,4.3,1.91,0.16,25
+111832,275,Jefté,PAL,LAT,Contundido,4.16,2.47,0.0,7
+117632,264,Garro,COR,MEI,Provável,10.15,4.79,0.64,32
+107908,264,Hugo,COR,LAT,Provável,6.81,8.7,2.81,1
+127242,264,Bahia,COR,MEI,Nulo,2.0,0.0,0.0,0
+131753,264,Felipe Longo,COR,GOL,Nulo,2.0,0.0,0.0,0
+145744,264,André,COR,MEI,Nulo,6.0,3.59,0.0,24
+133543,264,Gui Negão,COR,ATA,Nulo,2.96,1.33,-0.1,14
+141995,264,Dieguinho,COR,MEI,Nulo,3.13,1.31,0.0,19
+79701,283,Lucas Silva,CRU,MEI,Nulo,3.27,0.63,-0.75,20
+42500,283,Fagner,CRU,LAT,Nulo,5.95,3.76,-0.1,23
+84558,283,Lucas Romero,CRU,MEI,Nulo,8.75,5.01,0.0,24
+89275,283,William,CRU,LAT,Contundido,9.14,4.7,0.0,18
+45125,263,Tite,BOT,TEC,Provável,8.55,4.37,-0.09,17
+88479,287,Walace,VIT,MEI,Nulo,3.05,1.18,0.0,9
+96610,283,Matheus Pereira,CRU,MEI,Provável,13.69,7.53,-1.08,32
+93478,283,Wanderson,CRU,ATA,Nulo,3.97,1.84,0.0,20
+105047,283,João Marcelo,CRU,ZAG,Contundido,5.33,3.2,0.0,17
+100742,283,Matheus Henrique,CRU,MEI,Provável,5.73,2.2,1.31,33
+114405,283,Sinisterra,CRU,ATA,Contundido,5.85,3.27,0.0,8
+111690,285,Matheus Cunha,INT,GOL,Contundido,4.12,3.18,0.0,16
+124912,283,Jonathan Jesus,CRU,ZAG,Suspenso,6.95,4.56,0.0,23
+124526,275,Giay,PAL,LAT,Nulo,8.21,6.05,0.0,27
+113158,283,Marquinhos,CRU,ATA,Nulo,2.74,0.56,0.0,5
+146807,283,Rayan Lelis,CRU,ATA,Nulo,2.0,0.0,0.0,0
+132264,283,Arroyo,CRU,ATA,Nulo,8.44,5.04,0.0,28
+117404,283,Otávio,CRU,GOL,Suspenso,4.35,4.01,0.0,22
+131967,283,Villarreal,CRU,ATA,Nulo,7.72,4.44,0.0,17
+80061,262,Saúl,FLA,MEI,Nulo,5.12,1.65,0.0,13
+122660,2305,Japa,MIR,MEI,Nulo,5.16,3.3,0.0,9
+83528,262,Léo Pereira,FLA,ZAG,Nulo,8.51,4.52,0.0,28
+82627,262,Luiz Araújo,FLA,ATA,Nulo,6.66,2.68,0.0,19
+69783,262,Danilo,FLA,ZAG,Provável,5.97,2.98,0.23,13
+137542,283,Kaique Kenji,CRU,ATA,Nulo,2.15,1.16,-0.46,11
+86757,277,Everton,SAN,ATA,Provável,9.75,4.34,3.29,19
+84735,262,Jorginho,FLA,MEI,Provável,8.31,3.98,-0.48,30
+84816,262,Varela,FLA,LAT,Provável,8.21,4.73,0.42,28
+91473,262,Erick Pulgar,FLA,MEI,Nulo,5.71,2.85,-0.54,25
+90285,262,Bruno Henrique,FLA,ATA,Provável,5.77,2.46,0.32,28
+96652,264,Allan,COR,MEI,Nulo,3.44,1.72,0.0,22
+88393,262,Ayrton Lucas,FLA,LAT,Nulo,7.79,4.09,0.0,22
+109096,262,Plata,FLA,ATA,Contundido,11.44,6.65,0.0,22
+97867,262,Léo Ortiz,FLA,ZAG,Provável,9.26,4.25,1.17,31
+115914,262,Evertton Araújo,FLA,MEI,Provável,2.7,1.17,0.11,19
+99228,262,De la Cruz,FLA,MEI,Nulo,4.12,0.88,-0.33,14
+96870,262,Emerson Royal,FLA,LAT,Nulo,8.09,5.5,0.0,17
+98873,262,Samuel Lino,FLA,ATA,Provável,12.76,9.55,-0.8,35
+122318,262,Dyogo Alves,FLA,GOL,Nulo,4.53,5.0,1.53,1
+87863,262,Arrascaeta,FLA,MEI,Provável,12.52,4.84,0.05,26
+122573,280,Wallace Yan,RBB,ATA,Provável,7.25,5.08,2.06,17
+122320,262,Daniel Sales,FLA,LAT,Nulo,2.0,0.0,0.0,0
+140492,262,João Victor,FLA,ZAG,Nulo,3.67,3.25,0.0,2
+130189,262,Léo Nannetti,FLA,GOL,Nulo,2.0,0.0,0.0,0
+78445,266,Renê,FLU,LAT,Nulo,9.9,5.64,0.0,25
+143295,262,Joshua,FLA,MEI,Nulo,2.6,-0.3,0.0,1
+62977,266,Ganso,FLU,MEI,Provável,3.58,1.65,0.04,28
+145705,262,Douglas Telles,FLA,ATA,Nulo,2.0,0.0,0.0,0
+82463,266,Otávio,FLU,MEI,Nulo,2.83,1.13,0.02,9
+79631,266,Cano,FLU,ATA,Provável,5.05,2.45,0.91,10
+78855,294,Thiago Santos,CFC,ZAG,Provável,4.5,3.31,-0.64,27
+73384,266,Samuel Xavier,FLU,LAT,Suspenso,7.71,3.54,0.0,20
+78117,265,Everaldo,BAH,ATA,Nulo,4.97,3.05,0.0,18
+87228,266,Guilherme Arana,FLU,LAT,Provável,7.17,3.54,-0.91,22
+86485,294,Keno,CFC,ATA,Nulo,3.09,0.61,0.0,7
+89493,266,Igor Rabello,FLU,ZAG,Nulo,7.21,4.82,-1.19,6
+96340,277,Lima,SAN,MEI,Nulo,2.53,-0.34,0.0,5
+87258,266,Soteldo,FLU,ATA,Provável,3.63,1.79,-0.39,24
+110759,266,John Kennedy,FLU,ATA,Contundido,10.92,7.3,0.0,17
+101319,266,Guga,FLU,LAT,Nulo,7.33,4.49,0.0,21
+100987,266,Nonato,FLU,MEI,Provável,6.25,3.66,0.47,23
+101478,266,Marcelo Pitaluga,FLU,GOL,Nulo,3.0,0.0,0.0,0
+102137,266,Vitor Eudes,FLU,GOL,Provável,5.91,11.0,3.91,1
+102928,266,Canobbio,FLU,ATA,Provável,10.35,6.61,-0.26,26
+103523,266,Ignácio,FLU,ZAG,Provável,6.53,4.17,-0.26,20
+113034,266,Freytes,FLU,ZAG,Provável,4.58,2.56,-0.51,20
+140484,266,Riquelme Felipe,FLU,ATA,Suspenso,4.7,2.3,0.0,9
+63013,284,Marcos Rocha,GRE,LAT,Nulo,6.41,2.45,0.0,6
+127932,266,Júlio Fidelis,FLU,LAT,Provável,6.15,5.56,1.98,5
+132071,266,Serna,FLU,ATA,Nulo,6.21,3.7,0.08,35
+116447,266,Hércules,FLU,MEI,Nulo,7.51,3.94,0.89,31
+63289,263,Edenílson,BOT,MEI,Nulo,5.71,2.89,0.0,23
+87342,284,Kannemann,GRE,ZAG,Provável,5.38,2.89,1.52,11
+87887,284,Balbuena,GRE,ZAG,Provável,8.19,5.19,1.33,14
+72018,280,Tiago Volpi,RBB,GOL,Provável,9.76,5.48,0.47,27
+89273,284,João Pedro,GRE,LAT,Provável,4.38,2.55,0.72,14
+133679,275,Benedetti,PAL,ZAG,Provável,5.17,3.83,-0.88,6
+102318,284,Caio Paulista,GRE,LAT,Nulo,5.52,3.3,0.0,16
+105563,284,Carlos Vinícius,GRE,ATA,Provável,11.26,4.06,-0.41,34
+91706,284,Marlon,GRE,LAT,Provável,10.21,6.37,0.69,18
+90532,277,Arthur Melo,SAN,MEI,Provável,7.61,3.34,-0.15,17
+91908,284,Pavón,GRE,ATA,Provável,6.34,4.19,-0.15,31
+112616,284,Gabriel Grando,GRE,GOL,Nulo,4.25,1.9,0.0,2
+104994,284,Wagner Leonardo,GRE,ZAG,Nulo,6.18,2.86,0.0,11
+111309,284,Gustavo Martins,GRE,ZAG,Nulo,7.85,4.14,1.72,25
+116067,284,Thiago Beltrame,GRE,GOL,Nulo,2.08,0.7,0.0,1
+97145,284,Villasanti,GRE,MEI,Provável,6.26,3.77,-0.41,16
+130889,284,Riquelme,GRE,MEI,Nulo,2.42,-1.45,0.0,2
+70944,285,Bruno Henrique,INT,MEI,Nulo,4.4,2.08,0.0,31
+142004,284,Amuzu,GRE,ATA,Provável,7.13,4.33,-1.01,32
+92981,285,Ronaldo,INT,MEI,Provável,5.16,2.34,1.91,20
+92182,285,Juninho,INT,ZAG,Provável,6.48,4.66,-0.98,18
+89637,285,Thiago Maia,INT,MEI,Provável,4.47,2.54,-0.28,21
+72951,285,Mercado,INT,ZAG,Suspenso,5.88,3.16,0.0,24
+101960,285,Vitinho,INT,ATA,Provável,7.71,5.33,-0.91,35
+86711,294,Richard,CFC,MEI,Nulo,3.31,0.83,0.0,3
+107989,285,Carbonero,INT,ATA,Nulo,9.09,4.84,0.96,34
+88136,364,Ivan,REM,GOL,Nulo,7.59,7.2,0.0,2
+110510,285,Aguirre,INT,LAT,Provável,6.51,4.57,-1.43,28
+106202,285,Bruno Gomes,INT,MEI,Suspenso,7.74,4.16,0.0,35
+111466,285,Victor Gabriel,INT,ZAG,Nulo,3.83,1.94,0.0,18
+111683,285,Anthoni,INT,GOL,Nulo,4.54,2.92,0.0,13
+143488,285,Raykkonen,INT,ATA,Nulo,2.63,0.5,0.0,1
+68872,275,Marcelo Lomba,PAL,GOL,Provável,6.02,4.6,-1.06,2
+71631,284,Weverton,GRE,GOL,Provável,8.59,5.8,0.56,33
+70592,275,Felipe Anderson,PAL,MEI,Provável,6.9,3.61,-1.05,26
+84674,275,Lucas Evangelista,PAL,MEI,Nulo,3.91,1.96,0.0,31
+97653,275,Murilo,PAL,ZAG,Nulo,7.65,4.44,0.0,29
+93790,275,Marlon Freitas,PAL,MEI,Nulo,5.7,2.92,0.0,33
+102130,275,Piquerez,PAL,LAT,Nulo,11.05,6.54,0.0,17
+99818,275,Paulinho,PAL,ATA,Contundido,8.96,2.67,0.0,7
+71684,275,Gustavo Gómez,PAL,ZAG,Nulo,10.53,5.54,0.0,31
+92811,283,Bruno Rodrigues,CRU,ATA,Nulo,4.31,2.74,0.37,22
+105647,275,Maurício,PAL,MEI,Provável,7.23,4.64,-0.14,31
+104085,275,Bruno Fuchs,PAL,ZAG,Provável,7.72,4.15,0.25,15
+104084,275,Carlos Miguel,PAL,GOL,Nulo,8.92,5.72,0.0,35
+108683,275,Emiliano Martínez,PAL,MEI,Provável,3.95,1.68,0.43,18
+97795,364,Marcelinho,REM,LAT,Provável,5.83,4.55,0.13,31
+110506,275,Abel Ferreira,PAL,TEC,Provável,11.67,6.98,-0.28,37
+105175,275,Khellven,PAL,LAT,Provável,5.77,4.05,-0.05,25
+113103,275,Flaco López,PAL,ATA,Nulo,13.49,7.02,0.0,33
+112863,275,Ramón Sosa,PAL,ATA,Nulo,5.45,3.01,0.0,26
+89883,284,Dodi,GRE,MEI,Nulo,3.1,1.09,0.0,14
+136156,275,Larson,PAL,MEI,Provável,2.15,0.94,0.38,10
+72279,2305,Thomazella,MIR,GOL,Nulo,0.83,-1.35,0.0,2
+81005,2305,André Luis,MIR,ATA,Contundido,3.28,1.44,0.0,17
+73318,2305,Daniel Borges,MIR,LAT,Provável,6.06,4.57,-0.41,7
+143600,283,Kauã Moraes,CRU,LAT,Provável,5.69,3.85,-0.14,12
+79066,2305,Alex Muralha,MIR,GOL,Nulo,4.99,4.35,0.0,2
+97321,2305,Alesson,MIR,ATA,Provável,7.83,4.65,-0.69,30
+97460,2305,João Victor,MIR,ZAG,Provável,4.46,2.64,-0.96,31
+87742,2305,Neto Moura,MIR,MEI,Provável,3.53,2.22,-0.44,22
+98384,2305,Negueba,MIR,ATA,Contundido,8.57,5.23,0.0,8
+104027,2305,Rafael Guanaes,MIR,TEC,Provável,6.97,4.47,-1.06,33
+107700,364,Eduardo Melo,REM,ATA,Nulo,2.1,1.25,0.0,6
+82775,276,Lucas Ramon,SAO,LAT,Nulo,9.93,5.01,0.0,21
+90917,2305,Carlos Eduardo,MIR,ATA,Nulo,4.1,2.16,0.0,21
+101708,294,Felipe Jonatan,CFC,LAT,Provável,4.09,1.99,-0.2,22
+83257,277,Gabriel,SAN,ATA,Provável,10.48,6.11,1.16,27
+104204,2305,Edson Carioca,MIR,ATA,Nulo,4.63,3.12,-1.48,22
+105903,2305,Aldo Filho,MIR,MEI,Nulo,3.83,2.16,-0.33,18
+78478,277,Willian Arão,SAN,MEI,Provável,5.5,3.07,-0.95,25
+117403,294,Renato Marques,CFC,ATA,Nulo,2.62,0.77,0.0,8
+77777,277,João Schmidt,SAN,MEI,Nulo,3.74,1.71,0.0,17
+91866,364,Zé Ivaldo,REM,ZAG,Provável,5.27,2.93,-0.58,16
+84042,263,Tiquinho Soares,BOT,ATA,Provável,4.98,2.74,-0.49,18
+84847,277,Luan Peres,SAN,ZAG,Provável,6.34,3.79,1.34,29
+141754,277,Gabriel Bontempo,SAN,MEI,Provável,5.88,3.98,-0.23,30
+87470,277,Thaciano,SAN,MEI,Nulo,5.25,1.89,0.0,18
+102256,277,Rollheiser,SAN,MEI,Nulo,6.56,3.12,1.36,29
+95466,277,Igor Vinícius,SAN,LAT,Nulo,9.13,5.84,0.0,21
+102975,277,Escobar,SAN,LAT,Suspenso,9.27,5.55,0.0,23
+141868,277,Vini Lira,SAN,LAT,Contundido,3.79,2.42,0.0,4
+113690,277,Diógenes,SAN,GOL,Provável,6.56,4.67,1.33,12
+70164,276,Lucas Moura,SAO,MEI,Nulo,7.27,2.97,0.0,14
+85403,276,Danielzinho,SAO,MEI,Nulo,5.63,2.25,0.0,27
+89840,276,Calleri,SAO,ATA,Nulo,11.1,5.24,0.0,30
+63008,276,Rafael Tolói,SAO,ZAG,Contundido,7.32,4.77,0.0,13
+101290,276,Ferreira,SAO,ATA,Provável,6.57,3.43,0.27,25
+77656,276,Cédric Soares,SAO,LAT,Nulo,3.73,0.94,0.0,8
+105300,263,Ferraresi,BOT,ZAG,Provável,7.13,4.14,0.85,30
+80570,276,Wendell,SAO,LAT,Nulo,6.68,3.46,0.0,23
+91573,276,Arboleda,SAO,ZAG,Nulo,8.02,4.07,0.0,22
+106028,276,Coronel,SAO,GOL,Nulo,7.31,5.8,0.0,2
+104075,276,Sabino,SAO,ZAG,Contundido,6.93,3.99,0.0,24
+106294,276,Marcos Antônio,SAO,MEI,Nulo,5.47,2.43,-0.26,25
+107873,276,Bobadilla,SAO,MEI,Nulo,8.37,4.44,0.0,23
+131617,276,André Silva,SAO,ATA,Nulo,3.18,0.48,0.0,16
+118563,280,Rodriguinho,RBB,MEI,Nulo,5.38,3.27,-0.01,17
+113359,276,Pablo Maia,SAO,MEI,Provável,4.04,1.9,-0.53,26
+140542,276,Ryan Francisco,SAO,ATA,Provável,4.49,1.5,0.65,3
+71123,267,Thiago Mendes,VAS,MEI,Provável,8.22,4.38,0.78,33
+86410,2305,Victor Luis,MIR,LAT,Nulo,3.79,1.68,0.0,8
+81091,267,Jair,VAS,MEI,Nulo,4.78,2.05,0.0,11
+141609,276,Lucca,SAO,ATA,Provável,2.52,1.21,0.15,7
+117818,276,Young,SAO,GOL,Nulo,3.0,0.0,0.0,0
+93716,267,Paulo Henrique,VAS,LAT,Nulo,7.48,3.16,0.51,25
+86686,267,Tchê Tchê,VAS,MEI,Contundido,4.39,2.75,0.0,22
+90309,267,David,VAS,ATA,Nulo,4.31,2.57,0.0,25
+95936,267,Daniel Fuzato,VAS,GOL,Nulo,1.59,-1.0,0.0,0
+97095,267,Carlos Cuesta,VAS,ZAG,Contundido,4.47,1.51,0.0,15
+105584,267,Lucas Piton,VAS,LAT,Nulo,5.66,2.45,0.0,23
+99213,267,Puma Rodríguez,VAS,LAT,Provável,9.12,5.25,0.43,27
+111682,267,Adson,VAS,MEI,Nulo,5.6,3.12,0.0,16
+115141,267,Lucas Freitas,VAS,ZAG,Nulo,5.91,4.4,0.0,5
+117330,267,Robert Renan,VAS,ZAG,Provável,5.6,3.01,0.93,33
+90703,287,Matheuzinho,VIT,MEI,Provável,6.17,3.9,-0.06,32
+90588,287,Caíque,VIT,MEI,Nulo,4.65,2.47,-0.06,30
+42222,287,Osvaldo,VIT,ATA,Nulo,3.53,0.27,0.0,3
+118752,267,Mateus Carvalho,VAS,MEI,Nulo,3.71,0.5,-0.29,1
+116706,267,Andrés Gómez,VAS,ATA,Nulo,11.67,6.52,0.0,30
+101597,287,Ramon,VIT,LAT,Suspenso,7.8,5.16,0.0,19
+99440,287,Baralhas,VIT,MEI,Provável,9.09,5.94,-1.87,20
+122485,267,Barros,VAS,MEI,Contundido,8.61,4.64,0.0,18
+142279,267,Nuno Moreira,VAS,MEI,Nulo,4.43,1.74,0.0,22
+141386,364,Marcos Alexandre,REM,GOL,Nulo,1.0,0.0,0.0,0
+104118,287,Lucas Arcanjo,VIT,GOL,Provável,8.4,5.02,0.12,31
+111879,287,Mateus Silva,VIT,LAT,Provável,7.32,5.51,0.11,15
+116461,287,Jamerson,VIT,LAT,Provável,7.36,4.83,0.07,23
+92696,287,Renato Kayzer,VIT,ATA,Nulo,6.44,3.45,-0.8,25
+104330,287,Dudu,VIT,MEI,Contundido,5.01,3.95,0.0,2
+92273,293,Odair Hellmann,CAP,TEC,Provável,8.78,5.59,-0.04,35
+130620,287,Edenílson,VIT,MEI,Nulo,2.96,1.42,0.0,11
+90031,293,Mendoza,CAP,ATA,Provável,7.61,4.13,-0.06,35
+145387,287,Rúben Ismael,VIT,MEI,Nulo,3.23,0.25,-0.32,2
+85626,293,Léo,CAP,ZAG,Nulo,6.13,3.77,0.0,3
+80129,293,Jadson,CAP,MEI,Provável,4.96,3.28,-0.55,29
+105518,293,Renan Peixoto,CAP,ATA,Nulo,2.45,0.74,-0.22,10
+110668,293,Esquivel,CAP,LAT,Provável,7.93,5.14,0.16,25
+107985,293,Terán,CAP,ZAG,Nulo,5.67,3.91,0.0,14
+113113,293,Benavídez,CAP,LAT,Provável,7.07,4.76,-0.54,25
+110698,293,Mycael,CAP,GOL,Provável,6.87,3.65,-0.13,13
+112017,293,Felipinho,CAP,MEI,Nulo,4.53,2.63,0.0,13
+120433,293,Léo Derik,CAP,LAT,Nulo,4.59,3.03,0.0,11
+123101,293,Leozinho,CAP,ATA,Provável,6.88,4.99,1.0,24
+123869,293,Aguirre,CAP,ZAG,Provável,5.24,2.93,0.13,30
+122316,293,Batata,CAP,LAT,Nulo,1.0,0.0,0.0,0
+115266,293,Renan Viana,CAP,ATA,Nulo,2.0,0.0,0.0,0
+125746,293,Dudu,CAP,MEI,Nulo,2.2,1.57,-0.32,23
+128431,293,João Cruz,CAP,MEI,Provável,6.16,4.02,-0.02,29
+127970,293,Felipe Chiqueti,CAP,MEI,Nulo,1.77,1.18,0.0,8
+131832,293,Portilla,CAP,MEI,Nulo,2.6,1.22,0.0,22
+128427,293,Alejandro García,CAP,MEI,Nulo,4.0,0.0,0.0,0
+143193,293,Viveros,CAP,ATA,Nulo,11.47,8.14,0.0,29
+125926,293,Zapelli,CAP,MEI,Nulo,4.04,1.89,-0.31,25
+63354,294,Rodrigo Moledo,CFC,ZAG,Contundido,4.8,2.72,0.0,8
+130842,293,Matheus Soares,CAP,GOL,Nulo,1.0,0.0,0.0,0
+71227,294,Maicon,CFC,ZAG,Nulo,3.9,2.23,-1.47,17
+84339,294,Bruno Melo,CFC,LAT,Suspenso,5.77,2.75,0.0,32
+143532,293,Carlos Eduardo,CAP,GOL,Nulo,1.0,0.0,0.0,0
+82628,294,Tinga,CFC,LAT,Provável,6.08,3.68,-0.43,25
+117930,294,Lavega,CFC,ATA,Nulo,4.55,2.89,-0.55,32
+101405,2305,Wallisson,MIR,MEI,Nulo,4.28,2.51,0.0,22
+104811,294,Sebastián Gómez,CFC,MEI,Suspenso,4.05,2.47,0.0,31
+110708,294,Pedro Rangel,CFC,GOL,Nulo,6.94,4.6,0.0,19
+90302,294,Pedro Rocha,CFC,ATA,Provável,6.75,4.25,-0.48,35
+112576,294,Vini Paulista,CFC,MEI,Provável,3.71,2.1,0.05,30
+109127,294,Tiago Cóser,CFC,ZAG,Provável,3.26,2.36,-0.24,31
+84626,294,Josué,CFC,MEI,Provável,7.62,4.81,-0.48,33
+97878,294,Jacy,CFC,ZAG,Provável,5.86,3.93,0.25,31
+125803,294,Pedro Morisco,CFC,GOL,Provável,7.89,5.15,-0.79,18
+123648,294,Lucas Ronier,CFC,ATA,Contundido,10.77,6.7,0.0,18
+115840,294,Benassi,CFC,GOL,Nulo,1.0,0.0,0.0,0
+141337,294,Lucas Taverna,CFC,LAT,Nulo,2.69,1.95,0.0,4
+83074,364,Ygor Vinhas,REM,GOL,Nulo,3.0,0.0,0.0,0
+130283,294,Matheus Dias,CFC,MEI,Nulo,1.0,0.0,0.0,0
+143463,266,Wesley Natã,FLU,ATA,Nulo,2.43,2.05,0.0,7
+98224,364,Jáderson,REM,MEI,Nulo,2.35,0.78,0.0,12
+97520,2305,Shaylon,MIR,MEI,Nulo,4.21,2.27,0.0,22
+131279,294,Thiago Azaf,CFC,ATA,Nulo,1.0,0.0,0.0,0
+104257,364,João Lucas,REM,LAT,Nulo,4.34,2.42,-0.25,7
+96793,287,Camutanga,VIT,ZAG,Nulo,6.71,3.95,0.0,7
+82730,364,Marcelo Rangel,REM,GOL,Provável,5.65,3.84,0.05,34
+141385,364,João Victor,REM,GOL,Nulo,1.0,0.0,0.0,0
+102911,364,Zé Ricardo,REM,MEI,Provável,4.05,2.72,-0.23,32
+104470,315,Everton,CHA,LAT,Nulo,3.42,1.88,0.0,22
+111279,315,Mancha,CHA,LAT,Nulo,3.74,2.5,1.05,2
+101393,315,Eduardo Doma,CHA,ZAG,Provável,4.11,1.97,0.45,32
+68938,315,Giovanni Augusto,CHA,MEI,Contundido,5.68,4.29,0.0,25
+102906,315,Anderson,CHA,GOL,Nulo,6.18,4.16,0.0,19
+109336,315,Rafael Carvalheira,CHA,MEI,Contundido,5.7,2.72,0.0,14
+71043,265,Léo Vieira,BAH,GOL,Contundido,6.82,5.02,0.0,16
+97432,315,Victor Caetano,CHA,ZAG,Provável,3.93,1.7,1.17,10
+130414,315,Robert,CHA,MEI,Nulo,3.19,1.5,0.0,2
+116066,315,Rubens,CHA,ATA,Nulo,2.4,1.08,0.17,13
+121870,315,Gustavo Talles,CHA,LAT,Nulo,2.0,0.0,0.0,0
+140438,315,David,CHA,MEI,Provável,1.18,0.75,0.06,15
+130843,293,Arthur Dias,CAP,ZAG,Contundido,5.69,3.53,0.0,29
+97900,262,Vitão,FLA,ZAG,Nulo,6.39,2.29,0.0,12
+99552,262,Rossi,FLA,GOL,Provável,8.56,4.69,-0.02,35
+110426,285,Bernabei,INT,LAT,Contundido,9.63,5.77,0.0,29
+89837,266,Lucho Acosta,FLU,MEI,Suspenso,9.73,4.58,0.0,30
+68708,2305,Eduardo,MIR,MEI,Provável,6.03,3.53,-1.24,28
+89274,275,Andreas Pereira,PAL,MEI,Provável,11.57,4.41,0.76,35
+126471,277,Barreal,SAN,MEI,Nulo,10.02,4.81,0.0,25
+130806,315,Kauan,CHA,ZAG,Provável,4.29,3.98,-0.53,15
+51772,265,Everton Ribeiro,BAH,MEI,Nulo,8.23,3.37,1.0,26
+89368,284,Braithwaite,GRE,ATA,Nulo,5.11,1.59,-1.66,26
+78850,2305,Reinaldo,MIR,LAT,Provável,7.5,3.48,-0.98,30
+146991,283,Rhuan Gabriel,CRU,MEI,Nulo,1.39,1.2,0.0,1
+80287,276,Luciano,SAO,ATA,Nulo,13.28,5.42,0.0,27
+122781,277,Caballero,SAN,ATA,Nulo,3.62,1.67,0.0,8
+141776,277,Gustavo Henrique,SAN,MEI,Provável,5.82,4.71,1.09,22
+133673,277,Mateus Xavier,SAN,ATA,Nulo,2.33,1.2,0.0,1
+144423,283,Nicolas Pontes,CRU,LAT,Nulo,1.0,0.0,0.0,0
+115025,277,Miguelito,SAN,MEI,Nulo,5.19,4.05,0.0,10
+39148,266,Hulk,FLU,ATA,Nulo,11.27,6.01,0.0,28
+100652,264,Yuri Alberto,COR,ATA,Provável,11.53,4.78,0.44,25
+106104,284,Enamorado,GRE,ATA,Nulo,6.12,2.98,-0.13,30
+103445,283,Kaio Jorge,CRU,ATA,Provável,12.95,6.87,0.9,28
+128433,267,Johan Rojas,VAS,MEI,Nulo,4.07,1.71,0.0,17
+142130,283,Marcelo Eráclito,CRU,GOL,Nulo,1.0,0.0,0.0,0
+94583,262,Pedro,FLA,ATA,Provável,15.16,8.06,-1.32,36
+114802,275,Vitor Roque,PAL,ATA,Provável,14.14,6.0,0.06,23
+145400,280,Cauê,RBB,LAT,Nulo,4.23,3.47,0.0,3
+133696,263,Wallace Davi,BOT,MEI,Nulo,4.0,0.0,0.0,0
+108713,364,Galeano,REM,ATA,Nulo,6.6,2.4,0.0,21
+118655,267,Saldivia,VAS,ZAG,Nulo,6.35,4.18,0.18,18
+126182,285,Paulinho,INT,MEI,Nulo,3.55,1.6,0.06,29
+101908,2305,Willian Machado,MIR,ZAG,Provável,4.81,3.06,-0.11,27
+115986,2305,Denilson,MIR,MEI,Provável,4.69,2.69,-0.13,25
+126120,280,Marcelinho,RBB,MEI,Nulo,3.16,2.18,0.0,5
+132412,265,Román Gómez,BAH,LAT,Provável,7.74,4.46,-0.49,19
+114040,282,Minda,CAM,ATA,Contundido,6.66,3.3,0.0,20
+94514,2305,Lucas Oliveira,MIR,ZAG,Suspenso,5.3,2.81,0.0,15
+130280,267,Phillipe Gabriel,VAS,GOL,Nulo,1.0,0.0,0.0,0
+147090,282,Kauã Pascini,CAM,LAT,Nulo,4.28,3.62,-0.53,13
+94154,282,Maycon,CAM,MEI,Contundido,5.12,2.26,0.0,20
+141131,282,Vitão,CAM,ZAG,Provável,4.29,3.23,-0.28,11
+90061,315,Bruno Pacheco,CHA,LAT,Suspenso,7.19,4.46,0.0,24
+130048,284,Noriega,GRE,ZAG,Provável,7.44,4.23,0.0,27
+99815,275,Arias,PAL,MEI,Nulo,14.63,6.96,0.0,30
+93988,294,Breno Lopes,CFC,ATA,Provável,9.26,4.61,0.88,32
+103183,262,Andrew,FLA,GOL,Nulo,4.4,4.5,0.0,1
+106302,282,Preciado,CAM,LAT,Nulo,7.45,4.46,0.0,14
+100342,364,Léo Andrade,REM,ZAG,Nulo,4.79,2.95,0.0,4
+116034,282,Victor Hugo,CAM,MEI,Nulo,6.22,3.48,-0.17,27
+141873,264,Jacaré,COR,LAT,Nulo,2.0,0.0,0.0,0
+83433,364,Patrick,REM,MEI,Contundido,5.14,3.87,0.0,30
+106708,2305,Igor Formiga,MIR,LAT,Suspenso,10.0,5.61,0.0,29
+105089,284,Tetê,GRE,ATA,Nulo,7.99,2.94,0.0,26
+89256,283,Gerson,CRU,MEI,Provável,7.98,4.4,-0.15,31
+69208,264,Gabriel Paulista,COR,ZAG,Contundido,8.12,3.68,0.0,22
+110633,294,Gustavo,CFC,MEI,Nulo,3.3,0.9,0.0,4
+105157,285,Villagra,INT,MEI,Provável,4.85,2.23,-0.29,28
+71536,293,Luiz Gustavo,CAP,MEI,Provável,6.41,3.97,-0.23,28
+103388,287,Emmanuel Martínez,VIT,MEI,Provável,6.16,3.48,-0.01,27
+95362,282,Cassierra,CAM,ATA,Nulo,6.61,2.5,0.0,21
+113125,364,Picco,REM,MEI,Provável,6.55,3.58,0.5,32
+123689,264,Milans,COR,LAT,Nulo,8.4,4.88,0.0,9
+146374,293,Gilberto Junior,CAP,LAT,Nulo,5.4,3.26,0.0,9
+86859,364,José Welison,REM,MEI,Provável,4.36,3.19,0.57,30
+142265,265,Dell,BAH,ATA,Nulo,1.82,0.65,0.0,4
+97906,287,Riccieli,VIT,ZAG,Nulo,4.85,3.5,0.0,2
+107859,287,Fintelman,VIT,GOL,Nulo,2.0,0.0,0.0,0
+140496,284,Tiaguinho,GRE,MEI,Nulo,0.93,0.0,0.0,1
+110598,267,Marino Hinestroza,VAS,ATA,Provável,5.19,2.4,-0.31,20
+68952,287,Marinho,VIT,ATA,Nulo,4.78,2.08,0.0,15
+105842,287,Edu,VIT,ZAG,Nulo,4.13,1.5,0.0,1
+146623,275,Luis Pacheco,PAL,MEI,Nulo,1.72,0.3,0.0,6
+90370,264,Matheus Pereira,COR,MEI,Nulo,2.7,0.62,0.25,21
+145436,275,Belé,PAL,ATA,Provável,4.11,3.15,1.35,2
+87552,364,Vitor Bueno,REM,MEI,Nulo,6.42,3.5,-0.3,25
+141628,262,Pablo Lúcio,FLA,MEI,Nulo,2.0,0.0,0.0,0
+99789,267,Brenner,VAS,ATA,Provável,6.25,2.57,-0.11,22
+147088,282,Cissé,CAM,MEI,Nulo,2.51,1.8,0.0,19
+141551,282,Índio,CAM,MEI,Nulo,1.0,0.0,0.0,0
+145404,275,Arthur,PAL,LAT,Nulo,5.01,4.6,0.0,26
+101729,294,Fabinho,CFC,ATA,Nulo,2.17,1.36,0.0,12
+107075,287,Yuri Sena,VIT,GOL,Nulo,0.64,-1.0,0.0,0
+130906,293,Riquelme,CAP,MEI,Nulo,1.42,1.13,0.0,6
+147202,285,João Bezerra,INT,ATA,Nulo,0.81,0.26,-0.11,7
+124270,285,Allex,INT,MEI,Nulo,2.06,1.15,0.0,12
+94930,262,Lucas Paquetá,FLA,MEI,Nulo,13.8,6.48,0.0,24
+104134,287,Fabri,VIT,ATA,Nulo,4.32,2.0,0.0,11
+118844,264,Kaio César,COR,ATA,Provável,11.64,7.11,0.31,24
+145036,277,Fernando Pradella,SAN,ATA,Nulo,0.82,0.0,0.0,1
+142638,285,João Victor,INT,ATA,Nulo,0.63,-0.15,0.0,4
+130698,263,Kadu,BOT,LAT,Nulo,1.0,0.0,0.0,0
+146632,285,Alisson,INT,LAT,Nulo,1.0,0.0,0.0,0
+141615,276,Pedro Ferreira,SAO,MEI,Nulo,1.56,1.1,-0.03,8
+141406,267,Andrey Fernandes,VAS,ATA,Nulo,2.19,2.5,0.78,2
+142086,263,Kauan Toledo,BOT,ATA,Nulo,2.9,1.99,0.0,15
+147883,267,João Vitor,VAS,ATA,Nulo,3.49,3.13,0.0,4
+147782,263,Arthur Novaes,BOT,MEI,Nulo,1.0,0.0,0.0,0
+141991,364,Tico,REM,ATA,Nulo,0.94,0.25,0.0,2
+147788,263,Arthur Izaque,BOT,ATA,Nulo,1.0,0.0,0.0,0
+148109,364,Filipe Lima,REM,ATA,Nulo,1.0,0.0,0.0,0
+101715,285,Alerrandro,INT,ATA,Provável,7.56,4.37,-0.38,29
+148206,277,Nadson,SAN,ATA,Nulo,1.0,0.0,0.0,0
+123738,280,Herrera,RBB,ATA,Nulo,4.26,2.43,-0.22,30
+141126,282,Pedro Cobra,CAM,GOL,Nulo,1.0,0.0,0.0,0
+130438,285,Diego,INT,GOL,Contundido,1.0,0.0,0.0,0
+108131,315,Garcez,CHA,ATA,Contundido,5.29,4.19,0.0,17
+147546,284,Roger,GRE,MEI,Nulo,1.5,1.2,0.0,2
+105901,364,Edson Fernando,REM,MEI,Suspenso,1.66,0.4,0.0,6
+146410,263,Marquinhos,BOT,MEI,Nulo,0.85,0.0,0.0,1
+148152,294,Ararat,CFC,MEI,Nulo,4.0,0.0,0.0,0
+97911,287,Lucas Silva,VIT,ATA,Contundido,2.31,0.94,0.0,9
+70666,364,Marllon,REM,ZAG,Provável,4.89,2.83,0.06,32
+127969,266,Matheus Reis,FLU,ATA,Nulo,1.0,0.0,0.0,0
+82407,2305,Chico Kim,MIR,MEI,Provável,3.3,1.49,0.43,13
+116065,267,Cuiabano,VAS,LAT,Provável,12.28,7.4,-0.72,26
+108162,284,Nardoni,GRE,MEI,Nulo,5.68,1.81,0.0,17
+148124,315,Vinicius,CHA,ZAG,Nulo,1.63,0.1,0.0,2
+110144,267,Spinelli,VAS,ATA,Nulo,5.49,2.84,0.0,17
+148215,276,Djhordney,SAO,MEI,Provável,1.86,1.79,-0.53,14
+146430,263,Justino,BOT,ZAG,Nulo,3.41,2.69,0.0,14
+93371,294,Rodrigo Rodrigues,CFC,ATA,Nulo,3.43,0.55,0.0,2
+104666,277,Moisés,SAN,ATA,Nulo,4.78,2.35,0.0,13
+131964,263,Jhoan Hernández,BOT,LAT,Nulo,3.69,0.0,0.0,1
+130393,265,Luiz Gustavo,BAH,ZAG,Nulo,1.0,0.0,0.0,0
+126189,282,Tomás Pérez,CAM,MEI,Provável,3.15,1.26,-0.25,18
+124386,315,Kainã,CHA,GOL,Nulo,1.0,0.0,0.0,0
+97899,285,Matheus Bahia,INT,LAT,Provável,8.03,5.21,-1.38,26
+145563,277,João Ananias,SAN,ZAG,Provável,3.99,3.07,0.56,7
+104036,264,Labyad,COR,MEI,Contundido,4.52,2.05,0.0,11
+105048,364,Jajá,REM,ATA,Provável,6.63,5.22,0.08,30
+109987,263,Medina,BOT,MEI,Provável,7.08,3.57,0.59,27
+142261,284,Jeferson,GRE,ATA,Nulo,1.0,0.0,0.0,0
+139200,285,Pedro Kauã,INT,ZAG,Nulo,1.0,0.0,0.0,0
+133671,280,Gustavo Reis,RBB,GOL,Nulo,1.0,0.0,0.0,0
+147545,284,Jefinho,GRE,MEI,Nulo,1.46,1.5,0.0,1
+147875,262,Daniel Silva,FLA,ZAG,Nulo,1.0,0.0,0.0,0
+101807,277,Oliva,SAN,MEI,Nulo,5.71,2.78,-0.09,25
+143465,266,Keven Samuel,FLU,ATA,Nulo,1.0,0.0,0.0,0
+141400,263,Huguinho,BOT,MEI,Provável,4.42,2.67,0.13,17
+92747,282,Eduardo Domínguez,CAM,TEC,Provável,9.71,5.26,-0.19,31
+142275,262,Luiz Felipe,FLA,MEI,Nulo,1.0,0.0,0.0,0
+93368,277,Lucas Veríssimo,SAN,ZAG,Nulo,8.15,3.96,0.0,17
+124424,266,Rodrigo Castillo,FLU,ATA,Suspenso,7.74,3.95,0.0,23
+124219,266,Millán,FLU,ZAG,Nulo,4.74,2.25,0.0,9
+93834,294,Keiller,CFC,GOL,Nulo,4.0,0.0,0.0,0
+41929,284,Renato Gaúcho,GRE,TEC,Provável,10.25,5.77,0.56,25
+133690,267,Bruno Lopes,VAS,ATA,Nulo,1.57,1.7,0.0,1
+100804,364,Tchamba,REM,ZAG,Suspenso,4.3,2.61,0.0,24
+142260,284,Bernardo Zortea,GRE,MEI,Nulo,1.1,0.88,0.0,5
+88963,262,Leonardo Jardim,FLA,TEC,Provável,12.84,7.29,-0.18,34
+115537,265,Marcos Victor,BAH,ZAG,Nulo,5.02,4.33,0.0,13
+147268,287,Anderson Pato,VIT,ATA,Nulo,2.81,1.26,0.0,5
+81720,264,Lingard,COR,ATA,Contundido,3.76,1.87,0.0,20
+129661,265,Wendel,BAH,MEI,Nulo,1.65,2.0,0.0,1
+121823,264,Kauê,COR,GOL,Nulo,5.21,4.98,0.0,4
+140726,265,David Martins,BAH,MEI,Nulo,0.88,0.3,0.23,4
+141752,263,Caio Valle,BOT,MEI,Nulo,1.0,0.0,0.0,0
+84268,2305,Georgemy,MIR,GOL,Nulo,3.0,0.0,0.0,0
+148125,280,Ryan Augusto,RBB,LAT,Provável,5.39,4.2,0.96,14
+142257,284,Luis Eduardo,GRE,ZAG,Nulo,1.45,-0.3,0.0,2
+95131,364,Gabriel Taliari,REM,ATA,Nulo,8.1,4.47,-0.16,24
+141184,267,Walace Falcão,VAS,ZAG,Nulo,1.0,0.0,0.0,0
+143153,287,Tarzia,VIT,ATA,Provável,4.63,3.78,0.15,28
+145659,276,Nicolas,SAO,LAT,Contundido,2.79,5.0,0.0,1
+147192,293,Claudinho,CAP,LAT,Contundido,5.96,5.08,0.0,9
+141594,284,Pedro Gabriel,GRE,LAT,Nulo,4.93,3.28,0.0,16
+110605,315,Vinícius Balieiro,CHA,MEI,Contundido,3.62,1.84,0.0,5
+42411,277,Cuca,SAN,TEC,Provável,11.12,6.21,0.74,28
+143252,287,Gean,VIT,LAT,Nulo,0.63,-0.65,-0.01,2
+149715,277,Rafael Gonzaga,SAN,LAT,Nulo,2.5,1.3,0.0,3
+123005,265,Sidney,BAH,MEI,Nulo,1.0,0.0,0.0,0
+102877,364,Gabriel Poveda,REM,ATA,Provável,2.36,0.6,-0.47,17
+130209,287,Renê,VIT,ATA,Provável,9.97,7.6,-1.66,27
+103347,364,Matheus Alexandre,REM,LAT,Nulo,4.71,2.18,0.0,12
+127273,283,Artur Jorge,CRU,TEC,Provável,11.78,6.78,-0.1,28
+107256,287,Zé Vitor,VIT,MEI,Suspenso,5.09,3.53,0.0,23
+121811,315,Da Silva,CHA,MEI,Nulo,3.0,0.0,0.0,0
+97905,315,Matheus Aurélio,CHA,GOL,Provável,5.58,5.83,2.97,3
+94034,315,Kevin Ramírez,CHA,ATA,Nulo,3.89,2.8,0.0,8
+123016,364,David Braga,REM,MEI,Provável,3.7,2.35,-1.21,19
+101820,364,Mayk,REM,LAT,Nulo,5.47,3.05,-0.15,20
+124264,285,Kauan Jesus,INT,GOL,Provável,5.07,4.1,-1.31,7
+149993,264,Iago Machado,COR,ZAG,Nulo,1.11,0.6,0.0,2
+148717,276,Tetê,SAO,ATA,Nulo,0.63,-0.32,0.0,6
+147089,282,Cauã Soares,CAM,ATA,Nulo,1.45,1.04,-0.31,10
+130282,263,Anthony,BOT,ZAG,Nulo,3.0,0.0,0.0,0
+141405,267,Avellar,VAS,LAT,Nulo,2.8,3.45,0.0,2
+130309,277,Rodrigo Falcão,SAN,GOL,Nulo,1.0,0.0,0.0,0
+141795,287,Kauan Coutinho,VIT,ZAG,Nulo,1.0,0.0,0.0,0
+149991,294,David,CFC,ATA,Nulo,0.92,0.0,0.0,1
+150197,276,Osorio,SAO,ZAG,Provável,2.76,2.35,0.06,11
+130399,276,Igor Felisberto,SAO,LAT,Nulo,1.33,1.2,0.33,1
+85465,264,Alex Santana,COR,MEI,Nulo,3.75,0.9,0.0,2
+146701,285,Benjamin Arhin,INT,MEI,Nulo,1.73,-0.3,0.0,1
+149994,280,Jhuan Nunes,RBB,ATA,Nulo,1.79,1.27,0.0,3
+150757,277,Samuel Pierri,SAN,MEI,Nulo,1.88,0.45,0.0,2
+143253,287,Wendell,VIT,MEI,Nulo,2.0,0.0,0.0,0
+130233,265,Iuri,BAH,GOL,Nulo,1.0,0.0,0.0,0
+150180,267,Ramon Rique,VAS,MEI,Nulo,3.48,2.81,0.0,11
+150825,280,Breno,RBB,ZAG,Nulo,2.8,3.35,0.0,2
+132750,277,João Pedro,SAN,GOL,Nulo,1.0,0.0,0.0,0
+145660,285,Luiz Felipe,INT,LAT,Nulo,1.65,1.45,0.0,2
+150826,264,Nícollas,COR,ATA,Nulo,1.0,0.0,0.0,0
+148092,284,Vitor Ramon,GRE,LAT,Nulo,1.0,0.2,0.0,1
+142868,262,Johnny,FLA,LAT,Nulo,0.89,0.0,0.0,1
+129665,267,Pablo,VAS,GOL,Nulo,1.0,0.0,0.0,0
+144898,293,Vitinho,CAP,LAT,Nulo,1.0,0.0,0.0,0
+147792,275,Koné,PAL,ZAG,Nulo,2.0,0.0,0.0,0
+150952,293,Arthur Monteiro,CAP,LAT,Nulo,1.0,0.0,0.0,0
+141382,276,Gustavo Santana,SAO,ATA,Provável,3.1,1.95,-0.13,11
+144255,277,João Alencar,SAN,ZAG,Contundido,2.84,2.35,0.0,6
+150959,277,Davizinho,SAN,LAT,Nulo,3.31,3.0,1.3,5
+147736,277,Pepê Fermino,SAN,MEI,Nulo,1.0,0.0,0.0,0
+148126,280,Weimar Palacios,RBB,ZAG,Nulo,1.0,0.0,0.0,0
+141536,280,Yuri Alves,RBB,MEI,Nulo,1.55,1.05,0.0,4
+130279,267,Lukas Zuccarello,VAS,MEI,Nulo,2.32,1.3,0.0,1
+147544,284,Gabriel Menegon,GRE,GOL,Nulo,1.81,0.0,0.0,1
+141125,282,Robert,CAM,GOL,Nulo,1.0,0.0,0.0,0
+150995,262,Sayago,FLA,MEI,Nulo,2.0,0.0,0.0,0
+151003,275,Eduardo,PAL,ATA,Nulo,1.0,0.0,0.0,0
+144889,275,Victor Gabriel,PAL,MEI,Nulo,0.88,0.0,-0.12,1
+145413,275,Rafael Coutinho,PAL,MEI,Nulo,0.88,0.0,-0.12,1
+106907,287,Rafael Lacerda,VIT,TEC,Provável,8.27,5.16,-0.33,19
+146663,275,Kauan Lima,PAL,GOL,Nulo,1.0,0.0,0.0,0
+107203,315,Max,CHA,MEI,Provável,4.69,3.33,-1.49,7
+37715,266,Thiago Silva,FLU,ZAG,Nulo,7.52,4.62,0.0,9
+97101,283,Gabriel Rojas,CRU,LAT,Nulo,6.64,3.11,0.99,14
+94214,282,Léo Duarte,CAM,ZAG,Nulo,5.34,2.95,0.0,4
+108946,276,Victor Sá,SAO,ATA,Nulo,3.96,1.68,-0.28,9
+114208,265,Alejo Véliz,BAH,ATA,Provável,6.61,4.24,-0.36,19
+151120,293,Jorge Rivaldo,CAP,ATA,Nulo,3.69,1.87,-0.08,13
+102310,364,Matheus Felipe,REM,ZAG,Contundido,3.85,2.03,0.0,3
+130307,284,Wallace,GRE,ZAG,Suspenso,6.96,6.25,0.0,14
+130443,315,Luciano,CHA,ZAG,Nulo,1.0,0.0,0.0,0
+98617,285,Maripán,INT,ZAG,Provável,4.04,2.09,-0.92,13
+151294,315,Juan Ferreira,CHA,MEI,Nulo,1.0,0.0,0.0,0
+120681,265,Marco Moreno,BAH,ZAG,Nulo,4.41,1.82,0.0,4
+103626,294,Ocampo,CFC,ATA,Nulo,3.11,0.55,0.0,6
+146578,282,Gabriel Veneno,CAM,ATA,Nulo,1.97,0.5,0.0,1
